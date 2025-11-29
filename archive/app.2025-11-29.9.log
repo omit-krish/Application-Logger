@@ -1,0 +1,6 @@
+2025-11-29 15:59:30 DEBUG [main] o.s.b.t.s.TomcatServletWebServerFactory - Code archive: C:\Users\Dell\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.0\spring-boot-web-server-4.0.0.jar
+2025-11-29 15:59:30 DEBUG [main] o.s.b.t.s.TomcatServletWebServerFactory - Code archive: C:\Users\Dell\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.0\spring-boot-web-server-4.0.0.jar
+2025-11-29 15:59:30 DEBUG [main] o.s.b.t.s.TomcatServletWebServerFactory - None of the document roots [src/main/webapp, public, static] point to a directory and will be ignored.
+2025-11-29 15:59:30 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-11-29 15:59:30 DEBUG [main] o.s.b.w.c.s.WebApplicationContextInitializer - Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+2025-11-29 15:59:30 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1848 ms

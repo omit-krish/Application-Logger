@@ -1,0 +1,8 @@
+2025-11-29 15:59:08 INFO  [main] c.o.l.ApplicationLoggerApplication - Started ApplicationLoggerApplication in 4.812 seconds (process running for 5.88)
+2025-11-29 15:59:08 DEBUG [main] o.s.b.a.ApplicationAvailabilityBean - Application availability state LivenessState changed to CORRECT
+2025-11-29 15:59:08 INFO  [main] c.o.l.ApplicationLoggerApplication - this is info
+2025-11-29 15:59:08 WARN  [main] c.o.l.ApplicationLoggerApplication - this is warn
+2025-11-29 15:59:08 ERROR [main] c.o.l.ApplicationLoggerApplication - this is error
+2025-11-29 15:59:08 DEBUG [main] o.s.b.a.ApplicationAvailabilityBean - Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
+2025-11-29 15:59:24 DEBUG [SpringApplicationShutdownHook] o.s.b.a.ApplicationAvailabilityBean - Application availability state ReadinessState changed from ACCEPTING_TRAFFIC to REFUSING_TRAFFIC
+2025-11-29 15:59:24 DEBUG [SpringApplicationShutdownHook] o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Closing org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@1ae67cad, started on Sat Nov 29 15:59:05 IST 2025

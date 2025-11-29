@@ -1,0 +1,5 @@
+2025-11-29 15:59:05 INFO  [main] c.o.l.ApplicationLoggerApplication - Starting ApplicationLoggerApplication using Java 21.0.5 with PID 11616 (D:\ALL-JAVA-CONCEPTS-RECAP-2025\SPRING-BOOT-PROJECTS\Application-Logger\target\classes started by Dell in D:\ALL-JAVA-CONCEPTS-RECAP-2025\SPRING-BOOT-PROJECTS\Application-Logger)
+2025-11-29 15:59:05 INFO  [main] c.o.l.ApplicationLoggerApplication - No active profile set, falling back to 1 default profile: "default"
+2025-11-29 15:59:05 DEBUG [main] o.s.boot.SpringApplication - Loading source class com.omitkrish.logger.ApplicationLoggerApplication
+2025-11-29 15:59:05 DEBUG [main] o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Refreshing org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@1ae67cad
+2025-11-29 15:59:07 DEBUG [main] o.s.b.t.s.TomcatServletWebServerFactory - Code archive: C:\Users\Dell\.m2\repository\org\springframework\boot\spring-boot-web-server\4.0.0\spring-boot-web-server-4.0.0.jar

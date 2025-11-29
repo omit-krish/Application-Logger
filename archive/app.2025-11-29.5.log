@@ -1,0 +1,7 @@
+2025-11-29 15:59:07 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2324 ms
+2025-11-29 15:59:07 DEBUG [main] o.s.b.w.s.ServletContextInitializerBeans - Mapping filters: characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105
+2025-11-29 15:59:07 DEBUG [main] o.s.b.w.s.ServletContextInitializerBeans - Mapping servlets: dispatcherServlet urls=[/]
+2025-11-29 15:59:07 DEBUG [main] o.s.b.s.f.OrderedRequestContextFilter - Filter 'requestContextFilter' configured for use
+2025-11-29 15:59:07 DEBUG [main] o.s.b.s.f.OrderedCharacterEncodingFilter - Filter 'characterEncodingFilter' configured for use
+2025-11-29 15:59:07 DEBUG [main] o.s.b.s.f.OrderedFormContentFilter - Filter 'formContentFilter' configured for use
+2025-11-29 15:59:08 DEBUG [main] o.s.b.a.AutoConfigurationPackages - @EnableAutoConfiguration was declared on a class in the package 'com.omitkrish.logger'. Automatic @Repository and @Entity scanning is enabled.
